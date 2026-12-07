@@ -1,0 +1,86 @@
+{
+  "scenes": [
+    {
+      "id": "Cafe",
+      "story_order": 3,
+      "reset_before": "Next morning",
+      "start": {
+        "costumes": {
+          "Jules coat": "dry"
+        },
+        "props": {
+          "Map": "in pocket"
+        }
+      },
+      "end": {
+        "costumes": {
+          "Jules coat": "dry"
+        },
+        "props": {
+          "Map": "unfolded"
+        }
+      }
+    },
+    {
+      "id": "Docks",
+      "story_order": 1,
+      "start": {
+        "costumes": {
+          "Jules coat": "dry"
+        },
+        "props": {
+          "Map": "folded"
+        }
+      },
+      "end": {
+        "costumes": {
+          "Jules coat": "wet"
+        },
+        "props": {
+          "Map": "unfolded",
+          "Lantern": "lit"
+        }
+      }
+    },
+    {
+      "id": "Alley",
+      "story_order": 2,
+      "start": {
+        "costumes": {
+          "Jules coat": "dry"
+        },
+        "props": {
+          "Map": "folded"
+        }
+      },
+      "end": {
+        "costumes": {
+          "Jules coat": "wet"
+        },
+        "props": {
+          "Map": "folded"
+        }
+      }
+    },
+    {
+      "id": "Ferry",
+      "story_order": 4,
+      "start": {
+        "costumes": {
+          "Jules coat": "dry"
+        },
+        "props": {
+          "Map": "unfolded"
+        }
+      },
+      "end": {
+        "costumes": {
+          "Jules coat": "dry"
+        },
+        "props": {
+          "Map": "tucked away"
+        }
+      }
+    }
+  ]
+}
