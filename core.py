@@ -67,7 +67,8 @@ def analyze(data):
                         changes.append(entry)
         handoffs.append({"from": previous, "to": current, "reset": reset,
                          "mismatches": changes, "untracked": untracked})
-    return {"story_order": [scene[1] for scene in scenes], "handoffs": handoffs}
+    return {"review_scenes": [h["to"] for h in handoffs if h["mismatches"] or h["untracked"]],
+            "story_order": [scene[1] for scene in scenes], "handoffs": handoffs}
 
 
 def render(report):
@@ -82,4 +83,5 @@ def render(report):
             before = issue["before"] if issue["before"] is not None else "(untracked)"
             after = issue["after"] if issue["after"] is not None else "(untracked)"
             lines.append(f'  {issue["group"]} / {issue["item"]}: {before} > {after}')
+    lines.append(f'Review scenes: {report["review_scenes"]}')
     return "\n".join(lines)
